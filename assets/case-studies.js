@@ -26,21 +26,23 @@ window.PORTFOLIO_CASE_STUDIES = {
     problem: "Statistical work often stops once a coefficient crosses a threshold. Diagnostics exist, but they are scattered across functions and rarely answer the more useful question: what is the smallest reasonable change that makes the claim disappear?",
     role: "I designed and built the R package, attack engine, S3 methods, plotting and reporting layers, RStudio addin, vignettes, test suite, and CRAN publication workflow.",
     build: [
-      "Wrapped eight attack families around lm, glm, and supported hypothesis-test claims: row deletion, uncertainty, covariates, missingness, measurement error, placebos, specifications, and sample splits.",
-      "Ranked the smallest kill by severity so an analyst can see the weakest assumption without reading a pile of disconnected diagnostics.",
-      "Added survival scoring, leaderboards, static HTML reports, and visual maps that distinguish fragile results from attacks a claim survives.",
-      "Stored formula, term, alternative hypothesis, seed, attack settings, package version, R version, and session details with each result.",
-      "Built an optional RStudio addin that finds supported model objects and launches the same controlled workflow from the active session."
+      "Added coefficient contrasts and fixed-reference estimands alongside lm, glm, fixest, mixed-model, and Cox workflows, with unsupported refits reported explicitly.",
+      "Bounded searches with protected observations and terms, complete-unit deletion, refit budgets, and minimum certificates scoped to exhaustively evaluated finite spaces.",
+      "Integrated optional clustered inference, small-sample CR2 tests, wild cluster bootstrap, benchmarked confounding, and pooled MNAR outcome sensitivity.",
+      "Preserved study structure through group and time resampling, preprocessing variants, and bounded combined perturbations.",
+      "Built resumable checkpoints, local replay bundles, compatible-run comparisons, cached HTML exploration, CSV and Quarto exports, and a targets example."
     ],
     decisions: [
       "Marked a claim as fragile when a defined attack changes the result, with the exact attack and threshold preserved in the report.",
-      "Kept the public API small around attack, smallest_kill, attack_leaderboard, score_survival, report, print, and plot workflows.",
-      "Reported unsupported attacks and their reasons so every skipped check is visible in the final report.",
-      "Kept deterministic attacks reproducible under a fixed seed and separated optional dependencies from the core install path."
+      "Kept distance units specific to each attack family and made the heuristic survival score independent of duplicate attack variants.",
+      "Reported unsupported, failed, rejected, and untested searches instead of treating missing evidence as robustness.",
+      "Used fixed seeds, source fingerprints, recorded settings, and optional dependencies to keep each result reproducible and inspectable."
     ],
-    validation: "falsifyr is published on CRAN and has reached 1.2K users. Version 0.1.0 contains 11 exported functions, 65 testthat blocks, and eight attack families. The package has deterministic checks, explicit dependencies, and traceable results built into the release.",
+    validation: "Version 1.0.0 is published on CRAN; version 1.1.0 has been submitted for review, with maintainer confirmation complete. The update passes full-manual R CMD check --as-cran with zero errors, warnings, or notes across six Windows, Linux, and macOS configurations, including R-devel and Intel and Apple Silicon Macs. The installed-package suite passes 379 assertions; a separate backend-enabled run passes all 40 optional-method assertions. Statistical regressions are compared with independent enumeration and upstream implementations.",
     links: [
-      ["CRAN package", "https://cran.r-project.org/web/packages/falsifyr/index.html"],
+      ["CRAN package", "https://CRAN.R-project.org/package=falsifyr"],
+      ["Package documentation", "https://msaule.dev/falsifyr/"],
+      ["Release validation", "https://github.com/msaule/falsifyr/blob/main/docs/validation-1.1.0.md"],
       ["Generated attack report", "files/falsifyr/attack-report.html"]
     ]
   },

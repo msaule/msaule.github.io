@@ -14,8 +14,8 @@
   <text x="78" y="96" class="mono" fill="#d9ff43">05 / 16</text>
   <text x="78" y="142" class="mono" fill="#96998f">OPEN SOURCE</text>
   <text x="78" y="300" class="title">falsifyr</text>
-  <text x="78" y="716" class="metric">11</text>
-  <text x="78" y="760" class="label">exported functions</text>
+  <text x="78" y="716" class="metric">379</text>
+  <text x="78" y="760" class="label">package assertions</text>
   <text x="78" y="830" class="mono" fill="#6f7269">MS / SELECTED WORK</text>
   <rect x="610" y="60" width="930" height="780" fill="#151715" stroke="#33362f" stroke-width="2"/>
   <rect x="632" y="82" width="886" height="736" fill="#10110f"/>

@@ -45,24 +45,24 @@ window.PORTFOLIO_PROJECTS = [
     "category": "Open Source",
     "image": "images/projects/falsifyr/cover.png",
     "alt": "falsifyr attack report with a claim verdict and ranked robustness attacks",
-    "summary": "A CRAN-published R package that searches for the smallest plausible change capable of overturning a statistical claim.",
-    "detail": "falsifyr attacks fitted claims through row deletion, uncertainty changes, missingness, measurement error, placebos, specification search, and sample splits, then reports exactly where the result breaks and what it survives.",
+    "summary": "A CRAN-published R package for reproducible statistical stress testing, with constrained searches and replayable evidence.",
+    "detail": "The 1.1.0 update adds explicit perturbation limits, estimand claims, fixest support, study-aware sensitivity analyses, and replay bundles that show what was searched and where a result breaks.",
     "stats": [
       [
-        "11",
-        "exported functions"
+        "379",
+        "package assertions"
       ],
       [
-        "65",
-        "test blocks"
+        "6",
+        "R/OS configurations"
       ],
       [
-        "8",
-        "attack families"
+        "1.1.0",
+        "submitted to CRAN"
       ],
       [
-        "1.2K",
-        "package users"
+        "CRAN",
+        "v1.0.0 published"
       ]
     ],
     "tools": [
@@ -566,8 +566,8 @@ const PORTFOLIO_PROJECT_COPY = {
     detail: "The system turns a filing cycle into quarterly models, claim-specific evidence ledgers, nine forensic reviews, and analyst-ready dossiers that preserve every source and derivation."
   },
   falsifyr: {
-    summary: "An R package that actively tries to break a statistical result, then shows the smallest plausible change that makes the claim fragile.",
-    detail: "Eight attack families test row sensitivity, uncertainty, missingness, measurement error, placebos, specifications, and sample splits before producing a traceable report."
+    summary: "Statistical stress tests with bounded searches, study-aware resampling, and results you can replay.",
+    detail: "The 1.1.0 update adds protected observations, estimand and fixest claims, clustered inference, confounding and MNAR sensitivity, preprocessing variants, checkpoints, and replayable reports."
   },
   "radiology-value-pipeline": {
     summary: "A radiology workflow platform that connects imaging models to human review, audit trails, governance, and Power BI reporting, with its MRI evidence clearly bounded.",

@@ -31,17 +31,17 @@ window.PORTFOLIO_CASE_NARRATIVES = {
       ]
     },
     {
-      title: "One engine, eight attack families",
+      title: "Bounded searches and replayable evidence",
       paragraphs: [
-        "The package supports lm, glm, and selected hypothesis-test claims through row deletion, uncertainty, covariate, missingness, measurement-error, placebo, specification, and sample-split attacks. Every run records the formula, focal term, alternative hypothesis, seed, attack settings, package version, R version, and session details.",
-        "The output includes a survival score, smallest-kill result, leaderboard, static HTML report, and plots. Each result keeps the attack itself visible, so an analyst can see what changed and why instead of receiving a black-box score."
+        "The 1.1.0 update extends coefficient claims to fixed-reference estimands and contrasts, adds fixest support, and preserves study structure through group and time resampling. Protected observations, complete-unit deletion, and explicit refit budgets keep the perturbations within the declared design.",
+        "Results include search coverage, a family-based heuristic score, ranked attacks, and cached plots with uncertainty intervals. Checkpoints resume interrupted searches, while local bundles and source fingerprints let a reviewer replay a result."
       ]
     },
     {
       title: "Package-level engineering",
       paragraphs: [
         "I built the R package, S3 methods, plotting layer, reporting layer, RStudio addin, vignettes, and test suite as one release workflow. The addin finds supported model objects in an active RStudio session and launches the same controlled analysis without forcing a separate environment.",
-        "Version 0.1.0 contains 11 exported functions, 65 testthat blocks, and eight attack families. Local R CMD check --as-cran completes with the test suite passing."
+        "Version 1.0.0 is published on CRAN. The 1.1.0 source update passes full-manual CRAN-style checks across six Windows, Linux, and macOS configurations, with 379 installed-package assertions and 40 separately verified optional-method assertions."
       ]
     }
   ],
@@ -335,17 +335,17 @@ Object.assign(window.PORTFOLIO_CASE_NARRATIVES, {
       ]
     },
     {
-      title: "Eight ways to test a claim",
+      title: "Keep the study design inside the search",
       paragraphs: [
-        "The package supports lm, glm, and selected hypothesis-test workflows through row deletion, uncertainty, covariate, missingness, measurement-error, placebo, specification, and sample-split attacks. Each run records the model, focal term, alternative hypothesis, seed, attack settings, package version, R version, and session details.",
-        "The output includes a survival score, smallest-kill result, leaderboard, plots, and a static HTML report. The attack stays visible beside the result, so the user can inspect what changed rather than receiving a black-box robustness label."
+        "The 1.1.0 update adds protected observations and terms, complete-unit deletion, group and time resampling, and explicit fit budgets. Coefficient contrasts, fixed-reference estimands, and fixest models share the same claim-testing workflow.",
+        "Optional methods cover clustered inference, small-sample CR2 tests, wild cluster bootstrap, benchmarked confounding, and pooled MNAR sensitivity. A minimum is certified only within an exhaustively searched finite space; unavailable methods and incomplete searches stay visible."
       ]
     },
     {
       title: "Built as a real R package",
       paragraphs: [
         "I built the R package, S3 methods, reporting layer, plots, RStudio addin, vignettes, and test suite as one release workflow. The addin finds supported model objects in the active RStudio session and launches the same controlled analysis without forcing a separate environment.",
-        "Version 0.1.0 includes 11 exported functions, 65 testthat blocks, and eight attack families. falsifyr is published on CRAN with deterministic checks, explicit dependencies, and traceable results built into the release."
+        "Version 1.0.0 is published on CRAN. The 1.1.0 source update passes full-manual R CMD check --as-cran with zero errors, warnings, or notes across six R/OS configurations. Its installed-package suite passes 379 assertions, with another 40 optional-method assertions verified separately. Replay bundles, checkpoints, Quarto exports, and compatible-run comparisons keep the evidence useful after the first report."
       ]
     }
   ],
