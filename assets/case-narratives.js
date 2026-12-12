@@ -80,14 +80,14 @@ window.PORTFOLIO_CASE_NARRATIVES = {
       title: "Actions stay reviewable",
       paragraphs: [
         "I built preview-first code and file actions so an analyst can inspect a proposed change before it is applied. Ravel records approval history and blocks writes outside the detected project root unless the user explicitly allows them.",
-        "The package also includes helpers for lm and glm interpretation, Quarto methods and results drafting, provider configuration, and remote MCP declarations. The design keeps the useful parts of AI assistance close to reproducible analysis work."
+        "The 0.2.0 update adds data health and join checks, computed lm/glm diagnostics, fresh-session examples, and Quarto references to recorded results. Patches support undo, context starts with schema-only summaries, and chat runs in a cancellable background worker."
       ]
     },
     {
       title: "A real CRAN release workflow",
       paragraphs: [
-        "Ravel is published on CRAN, has reached 2.9K users, and installs through install.packages('ravel'). I prepared the documentation, test suite, examples, release assets, pkgdown site, GitHub Actions matrix, and submission materials as part of the package itself.",
-        "Version 0.1.2 added OpenAI Responses API support, remote MCP declarations, refreshed provider defaults, and stronger file-action controls. The release passed checks across Windows, macOS, Ubuntu release, and Ubuntu devel."
+        "Ravel is published on CRAN and installs through install.packages('ravel'). The 0.2.0 update is available from GitHub and has been uploaded to CRAN, pending maintainer email confirmation. I maintain the package, reference site, examples, and release checks together.",
+        "All ten check configurations passed with zero errors, warnings, or notes: Linux release, development, previous, and minimum R; current and previous R on Intel and Apple silicon Macs; and Windows release and development R. The exact source tarball also passed the official Apple M1 builder. Live Copilot and Codex chat passed; other provider coverage uses fixtures, with OpenAI API verification limited by account quota."
       ]
     }
   ],
@@ -361,14 +361,14 @@ Object.assign(window.PORTFOLIO_CASE_NARRATIVES, {
       title: "Actions stay reviewable",
       paragraphs: [
         "I built preview-first code and file actions so an analyst can inspect a proposed change before it is applied. Ravel records approval history and blocks writes outside the detected project root unless the user explicitly allows them.",
-        "The package also includes helpers for lm and glm interpretation, Quarto methods and results drafting, provider configuration, and remote MCP declarations. The useful parts of AI assistance stay close to reproducible analysis work."
+        "The 0.2.0 update adds data health and join checks, computed lm/glm diagnostics, fresh-session examples, and Quarto references to recorded results. Patches support undo, context starts with schema-only summaries, and chat runs in a cancellable background worker."
       ]
     },
     {
       title: "A published CRAN release",
       paragraphs: [
-        "Ravel is published on CRAN, has reached 2.9K users, and installs through install.packages('ravel'). I prepared the documentation, test suite, examples, release assets, pkgdown site, GitHub Actions matrix, and submission materials as part of the package itself.",
-        "Version 0.1.2 added OpenAI Responses API support, remote MCP declarations, refreshed provider defaults, and stronger file-action controls. The release passed checks across Windows, macOS, Ubuntu release, and Ubuntu devel."
+        "Ravel is published on CRAN and installs through install.packages('ravel'). The 0.2.0 update is available from GitHub and has been uploaded to CRAN, pending maintainer email confirmation. I maintain the package, reference site, examples, and release checks together.",
+        "All ten check configurations passed with zero errors, warnings, or notes: Linux release, development, previous, and minimum R; current and previous R on Intel and Apple silicon Macs; and Windows release and development R. The exact source tarball also passed the official Apple M1 builder. Live Copilot and Codex chat passed; other provider coverage uses fixtures, with OpenAI API verification limited by account quota."
       ]
     }
   ],

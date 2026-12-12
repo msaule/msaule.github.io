@@ -30,9 +30,9 @@
       ['images/projects/wayline/vegas-greensboro-250-mobile.png', 'Mobile itinerary']
     ],
     ravel: [
-      ['images/projects/ravel/pkgdown-home.png', 'Package documentation home'],
-      ['images/projects/ravel/showcase.png', 'Ravel showcase article'],
-      ['images/projects/ravel/reference.png', 'Function reference']
+      ['images/projects/ravel/pkgdown-home-0.2.0.jpg', 'Package documentation home'],
+      ['images/projects/ravel/analysis-0.2.0.jpg', 'Analysis workflows and support boundaries'],
+      ['images/projects/ravel/reference-0.2.0.jpg', 'Function reference']
     ],
     'constrained-ai-compiler': [
       ['images/projects/constrained-ai-compiler/cover.svg', '971-cycle compiler result'],

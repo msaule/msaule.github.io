@@ -121,24 +121,24 @@ window.PORTFOLIO_PROJECTS = [
     "category": "Open Source",
     "image": "images/projects/ravel/cover.png",
     "alt": "Ravel R package documentation homepage",
-    "summary": "A CRAN-published R package used by 2.9K people that gives RStudio a context-aware copilot for statistical work, model interpretation, safe actions, and Quarto drafting.",
-    "detail": "Ravel understands the active editor, selected code, loaded objects, console output, plots, git state, and package structure. Actions are staged and reviewable instead of silently changing an analyst's work.",
+    "summary": "A CRAN-published RStudio copilot with data checks, model diagnostics, reproducible examples, and reviewed code and file actions.",
+    "detail": "The 0.2.0 source update adds join audits, computed lm/glm diagnostics, fresh-session examples, patches with undo, schema-only context, and cancellable background chat.",
     "stats": [
       [
         "CRAN",
         "accepted package"
       ],
       [
-        "2.9K",
-        "package users"
+        "0.2.0",
+        "source update"
       ],
       [
-        "MCP",
-        "remote declarations"
+        "10",
+        "check configurations"
       ],
       [
-        "Safe",
-        "staged actions"
+        "284",
+        "Unix test assertions"
       ]
     ],
     "tools": [
@@ -149,7 +149,7 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "featured": true,
     "thumbnail": "images/project-thumbnails/ravel.svg",
-    "thumbnailSource": "images/projects/ravel/pkgdown-home.png"
+    "thumbnailSource": "images/projects/ravel/pkgdown-home-0.2.0.jpg"
   },
   {
     "slug": "wayline",
@@ -574,8 +574,8 @@ const PORTFOLIO_PROJECT_COPY = {
     detail: "The platform distinguishes 20 real public CUDA MRI volumes from 120,000 deterministic engineering evaluations and retains study, model, prompt, findings, feedback, and reporting lineage for review."
   },
   ravel: {
-    summary: "A CRAN-published RStudio copilot used by 2.9K people that understands the active analysis and keeps every proposed code or file action visible and reviewable.",
-    detail: "Ravel collects explicit project context, supports model interpretation and Quarto drafting, and stages changes for approval rather than quietly modifying an analyst's work."
+    summary: "A CRAN-published RStudio copilot with data checks, model diagnostics, and code and file changes the analyst reviews before applying.",
+    detail: "The 0.2.0 source update adds join audits, computed diagnostics, reproducible examples, patches with undo, and cancellable chat, verified across ten R configurations."
   },
   "constrained-ai-compiler": {
     summary: "A dependency-aware VLIW/SIMD compiler that drove a frozen machine-learning kernel to 971 cycles, placing #25 worldwide and finishing 28 cycles ahead of the public Claude Code Fable 5 baseline.",

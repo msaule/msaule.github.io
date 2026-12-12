@@ -122,21 +122,23 @@ window.PORTFOLIO_CASE_STUDIES = {
       "Collected active editor code, selections, loaded objects, console output, plots, project files, package metadata, and git state through explicit RStudio-aware helpers.",
       "Added official API and CLI integrations for multiple providers, including OpenAI Responses API support and remote MCP declarations.",
       "Built preview-first code and file actions with approval history and default blocking of writes outside the detected project root.",
-      "Added interpretation helpers for lm and glm workflows plus Quarto drafting for methods, results, diagnostics, and interpretation.",
-      "Published an installable package, reference site, articles, release assets, and cross-platform checks."
+      "Added data health reports, join audits, computed lm/glm diagnostics, and Quarto references backed by recorded execution results.",
+      "Added fresh-session examples, reviewed patches with undo, context exclusions, a local Ollama adapter, and cancellable background chat."
     ],
     decisions: [
-      "Used explicit context collection rather than quietly sending an entire project to a provider.",
-      "Staged every mutating action for review and avoided .GlobalEnv execution unless a user requests it.",
+      "Used schema-only summaries by default, explicit object and column exclusions, and outgoing-context review.",
+      "Bound approvals to reviewed contents, rejected stale files and repeated execution, and kept code execution in a session-scoped environment by default.",
       "Kept network-backed providers out of examples and tests to meet CRAN expectations and maintain deterministic checks.",
       "Added MCP capability without a new required dependency, preserving a light installation path."
     ],
-    validation: "Ravel is published on CRAN, has reached 2.9K users, and installs through install.packages('ravel'). Version 0.1.2 passed the GitHub Actions matrix on Windows, macOS, Ubuntu release, and Ubuntu devel. The submitted package checks reported zero errors, zero warnings, and one note.",
+    validation: "Ravel is published on CRAN; the 0.2.0 update is available from GitHub and has been uploaded for CRAN review, pending maintainer email confirmation. All ten CRAN-style check configurations passed with zero errors, warnings, or notes, covering Linux, Windows, Intel Macs, and Apple silicon. Unix runs pass 284 assertions; Windows passes 281 and skips a symlink test exercised on Unix.",
     links: [
       ["CRAN package", "https://cran.r-project.org/package=ravel"],
-      ["Package website", "https://msaule.github.io/ravel/"],
+      ["Package website", "https://msaule.dev/ravel/"],
       ["GitHub repository", "https://github.com/msaule/ravel"],
-      ["Reference documentation", "https://msaule.github.io/ravel/reference/"]
+      ["Reference documentation", "https://msaule.dev/ravel/reference/"],
+      ["Analysis guide", "https://msaule.dev/ravel/articles/ravel-analysis.html"],
+      ["Release checks", "https://github.com/msaule/ravel/actions/runs/48941533625"]
     ]
   },
   "mercury-market-sim": {
