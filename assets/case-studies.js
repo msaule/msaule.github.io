@@ -133,14 +133,14 @@ window.PORTFOLIO_CASE_STUDIES = {
       "Kept network-backed providers out of examples and tests to meet CRAN expectations and maintain deterministic checks.",
       "Added MCP capability without a new required dependency, preserving a light installation path."
     ],
-    validation: "Ravel is published on CRAN; the 0.2.0 update is available from GitHub and has been submitted to CRAN for review. All ten CRAN-style check configurations passed with zero errors, warnings, or notes, covering Linux, Windows, Intel Macs, and Apple silicon. Unix runs pass 284 assertions; Windows passes 281 and skips a symlink test exercised on Unix.",
+    validation: "Ravel is published on CRAN. The 0.2.0 source update is available from GitHub; the CRAN package page reports the latest accepted release. All ten CRAN-style check configurations passed with zero errors, warnings, or notes, covering Linux, Windows, Intel Macs, and Apple silicon. Unix runs pass 290 assertions; Windows passes 287 and skips a symlink test exercised on Unix.",
     links: [
       ["CRAN package", "https://cran.r-project.org/package=ravel"],
       ["Package website", "https://msaule.dev/ravel/"],
       ["GitHub repository", "https://github.com/msaule/ravel"],
       ["Reference documentation", "https://msaule.dev/ravel/reference/"],
       ["Analysis guide", "https://msaule.dev/ravel/articles/ravel-analysis.html"],
-      ["Release checks", "https://github.com/msaule/ravel/actions/runs/48941533625"]
+      ["Release checks", "https://github.com/msaule/ravel/actions/runs/49075464614"]
     ]
   },
   "mercury-market-sim": {

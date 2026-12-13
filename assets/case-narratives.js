@@ -86,7 +86,7 @@ window.PORTFOLIO_CASE_NARRATIVES = {
     {
       title: "A real CRAN release workflow",
       paragraphs: [
-        "Ravel is published on CRAN and installs through install.packages('ravel'). The 0.2.0 update is available from GitHub and has been submitted to CRAN for review. I maintain the package, reference site, examples, and release checks together.",
+        "Ravel is published on CRAN and installs through install.packages('ravel'). The 0.2.0 source update is available from GitHub; the CRAN package page shows the latest accepted release. I maintain the package, reference site, examples, and release checks together.",
         "All ten check configurations passed with zero errors, warnings, or notes: Linux release, development, previous, and minimum R; current and previous R on Intel and Apple silicon Macs; and Windows release and development R. The exact source tarball also passed the official Apple M1 builder. Live Copilot and Codex chat passed; other provider coverage uses fixtures, with OpenAI API verification limited by account quota."
       ]
     }
@@ -367,7 +367,7 @@ Object.assign(window.PORTFOLIO_CASE_NARRATIVES, {
     {
       title: "A published CRAN release",
       paragraphs: [
-        "Ravel is published on CRAN and installs through install.packages('ravel'). The 0.2.0 update is available from GitHub and has been submitted to CRAN for review. I maintain the package, reference site, examples, and release checks together.",
+        "Ravel is published on CRAN and installs through install.packages('ravel'). The 0.2.0 source update is available from GitHub; the CRAN package page shows the latest accepted release. I maintain the package, reference site, examples, and release checks together.",
         "All ten check configurations passed with zero errors, warnings, or notes: Linux release, development, previous, and minimum R; current and previous R on Intel and Apple silicon Macs; and Windows release and development R. The exact source tarball also passed the official Apple M1 builder. Live Copilot and Codex chat passed; other provider coverage uses fixtures, with OpenAI API verification limited by account quota."
       ]
     }
